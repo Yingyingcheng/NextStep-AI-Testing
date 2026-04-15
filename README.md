@@ -9,6 +9,20 @@ This project uses **Java 17**, **Maven**, and **Selenium** to perform automated 
 * `.github/workflows/nextstep-check.yml`: GitHub Actions configuration for the 6-hour cron job.
 * `NextStepAITest.java`: Main Selenium test class.
 * `pom.xml`: Project Object Model file containing dependencies.
+```text
+
+NextStep-AI-Testing/
+├── .github/
+│   └── workflows/
+│       └── nextstep-check.yml
+├── src/
+│   └── main/
+│       └── java/
+│           └── NextStepAITest.java
+├── pom.xml
+└── README.md
+
+```
 
 ## 🛠 Setup & Local Running
 1. Ensure you have **JDK 17** and **Maven** installed.
